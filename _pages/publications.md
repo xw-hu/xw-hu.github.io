@@ -5,11 +5,17 @@ layout: single
 author_profile: true
 ---
 
-**Summary:** CVPR/ICCV/ECCV (17), NeurIPS/ICML (6), AAAI/IJCAI/ACM MM (11), TPAMI/IJCV (4), IEEE Transactions (22).  
+**Summary:** CVPR/ICCV/ECCV (17), NeurIPS/ICML (6), AAAI/IJCAI/ACM MM (12), TPAMI/IJCV (4), IEEE Transactions (22).  
 <small>^ joint first authors; * corresponding author</small>
 
+**2027**                                     
 
-**2026**
+- Co-Evolving Restoration and Evaluation for Real-World Adverse Weather Image Restoration                                                                                               
+  _Dehan Li, Yanxu Zhu, Zhengzhe Liu, and **Xiaowei Hu\***_                               
+  AAAI Conference on Artificial Intelligence (**AAAI**), accepted, 2027.                                                                                            
+
+
+**2026**                       
 
 - Unveiling Deep Shadows: A Survey and Benchmark on Image and Video Shadow Detection, Removal, and Generation in the Deep Learning Era     
   _**Xiaowei Hu^\***, Zhenghao Xing^, Tianyu Wang, Chi-Wing Fu, and Pheng-Ann Heng_   

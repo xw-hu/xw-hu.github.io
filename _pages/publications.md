@@ -256,7 +256,7 @@ author_profile: true
 **2022**
 
 - Sparse2Dense: Learning to Densify 3D Features for 3D Object Detection  
-  _Tianyu Wang, **Xiaowei Hu***, Zhengze Liu, and Chi-Wing Fu_  
+  _Tianyu Wang, **Xiaowei Hu***, Zhengzhe Liu, and Chi-Wing Fu_  
   Advances in Neural Information Processing Systems (**NeurIPS**), 2022.  
   [[paper](https://openreview.net/pdf?id=P6uZ7agiyCT)] [[arXiv](https://arxiv.org/pdf/2211.13067.pdf)] [[code](https://github.com/stevewongv/Sparse2Dense)]
 
